@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kitchen Inventory</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_recipes">Recipes</string>
+    <string name="nav_meal_plan">Meal Plan</string>
+    <string name="nav_food_waste">Food Waste</string>
+    <string name="nav_settings">Settings</string>
+</resources>
